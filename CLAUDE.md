@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-A static, single-page bandwidth calculator for RAVENNA / AES67 / SMPTE ST 2110-30 audio-over-IP networks. Hosted on GitHub Pages at **ravennacalc.com**.
+A static, single-page bandwidth calculator for RAVENNA / AES67 / SMPTE ST 2110-30 audio-over-IP networks. Hosted on GitHub Pages at **ravcalc.matt-thomas.work**.
 
 No build tools, package managers, frameworks, or dependencies — everything is plain HTML, CSS, and vanilla JS. Open `index.html` directly in a browser to develop.
 
@@ -65,4 +65,4 @@ The "Export CSV" button in the results card downloads `ravenna-bandwidth.csv` co
 
 ## Disclaimer
 
-The footer may contain a legal disclaimer that ravennacalc.com is independent and unaffiliated with LAWO AG. This text may be removed or altered as needed.
+The footer may contain a legal disclaimer that ravcalc.matt-thomas.work is independent and unaffiliated with LAWO AG. This text may be removed or altered as needed.

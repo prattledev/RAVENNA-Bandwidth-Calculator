@@ -1,6 +1,6 @@
-# ravennacalc.com
+# ravcalc.matt-thomas.work
 
-A static, single-page bandwidth calculator for RAVENNA / AES67 / SMPTE ST 2110-30 audio-over-IP networks. Hosted on GitHub Pages at [ravennacalc.com](https://ravennacalc.com).
+A static, single-page bandwidth calculator for RAVENNA / AES67 / SMPTE ST 2110-30 audio-over-IP networks. Hosted on GitHub Pages at [ravcalc.matt-thomas.work](https://ravcalc.matt-thomas.work).
 
 ## Features
 
@@ -34,4 +34,4 @@ calculator.js   — all JavaScript
 
 ## License
 
-© 2026 ravennacalc.com
+© 2026 ravcalc.matt-thomas.work
